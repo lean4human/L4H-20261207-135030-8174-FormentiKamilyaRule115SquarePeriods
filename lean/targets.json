@@ -9,5 +9,34 @@
   "harness_revision": "66556b0dfdcccd410e160362aab8b2c16217be07",
   "repository": "lean4human/L4H-20261207-135030-8174-FormentiKamilyaRule115SquarePeriods",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "If a finite initial configuration of reversible elementary second-order cellular automaton 115 on the integer line has least positive period p, does some finite initial configuration have least positive period p²?",
+          "title": "Formenti–Kamilya Question 2 on squared least periods of reversible elementary second-order cellular automaton 115",
+          "value": "The question tests a proposed arithmetic property of the exact periods realized by finite initial states of rule 115."
+        },
+        "zh": {
+          "statement": "在整数格上的可逆初等二阶元胞自动机 115 中，如果某个有限初态的最小正周期为 p，是否存在一个有限初态，其最小正周期为 p²？",
+          "title": "Formenti–Kamilya 问题 2：可逆初等二阶元胞自动机 115 的最小周期对平方封闭吗？",
+          "value": "这个问题考察规则 115 在有限初态上能够实现的最小周期集合是否具有平方封闭性。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Enrico Formenti",
+          "Supreeti Kamilya"
+        ],
+        "locator": "arXiv:2606.13159v1, §3, Question 2 on printed p. 97 (PDF p. 3), with finite configurations and the global rule defined in §2.1, pp. 95–96.",
+        "path": "README.md",
+        "prior_credit": "Formenti and Kamilya ask the square-closure question and report it unanswered in this version. Their Proposition 1 gives closure under least common multiple. A later formal result in FormentiKamilyaRule115SquareClosure.result refutes square closure by showing that least period three occurs while nine does not occur for finite initial configurations.",
+        "revision": "3f6e0faac8f55646d1574471f5103be4c2150e92",
+        "sha256": "23a037dc728dfffdaf4e1dde7cc38ae306706af60e9b567a9cac51236be9a85e"
+      },
+      "state": "preparing",
+      "target_digest": "a11b35cc199957ea177f052ba51f2190593468b1718d48e8bf78a542aadebd01"
+    }
+  }
 }
