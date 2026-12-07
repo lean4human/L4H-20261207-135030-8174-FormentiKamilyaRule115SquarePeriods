@@ -24,6 +24,30 @@
           "value": "这个问题考察规则 115 在有限初态上能够实现的最小周期集合是否具有平方封闭性。"
         }
       },
+      "review": {
+        "boundary_cases": "Zero cannot be a realized least positive period. No condition forces the two witnessing configurations to coincide, and a nonfinite periodic background cannot act as a finite witness.",
+        "correspondence": {
+          "conclusion": "A return after p steps and exclusion of all positive smaller returns specify the least positive period. For each p satisfying the predicate, the identical predicate at p squared supplies its own existential initial pair.",
+          "correspondence": "The same least-period predicate appears twice in the implication. Unfolding it supplies exactly the finite initial pairs and first positive return conditions in the original question.",
+          "definitions": "The two Boolean functions on the integer line give the past and present layers. The local elementary rule in Wolfram order 111 through 000 has outputs 0,1,1,1,0,0,1,1 for rule 115. Taking its exclusive or with the old layer and shifting the present layer to the past gives the stated second-order step.",
+          "hypotheses": "Each existential initial pair has finitely many sites with a one in either layer. Finite support of their union is equivalent to finiteness of both original supports. It is required only of the initial pair.",
+          "reviewer": "site-review-P-XLxbzEN3ONI_P5aet-0pcWUfagR4HNJn35t3uC8eU",
+          "scope": "This is Question 2 on square closure of the periods of finite initial configurations on the integer line. Question 1 on arbitrary multiples of three is a distinct proposition.",
+          "source_statement": "On printed page 97 the authors ask whether the square of any period of RESOCA 115 is a period. In the preceding paragraphs they define a period as the smallest positive return time attained by a finite initial pair."
+        },
+        "dependencies": "Only Boolean operations, integer neighbors, finite sets, and functional iteration occur in the target. It assumes no classification or period theorem about the automaton.",
+        "domains": "Sites range over all integers and states over two Boolean components. All candidate periods are natural numbers with positivity tested within the predicate.",
+        "evidence": {
+          "audit_sha256": "38e7e03ca78a4fc12baf96dee1a09d02997a83903764cfa0397a17c3628ed422",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d113a1cb256c7d477b4b45cf2c109894e8950fcc805dc41654b2b25f77a08b64"
+        },
+        "nonvacuity": "The initially all-zero pair has least period three by three steps of the transition rule. Question 2 therefore includes a genuine assertion about least period nine.",
+        "preparer": "site-publication-3f6e0faac8f55646d1574471f5103be4c2150e92",
+        "reviewer": "site-review-P-XLxbzEN3ONI_P5aet-0pcWUfagR4HNJn35t3uC8eU",
+        "source_sha256": "23a037dc728dfffdaf4e1dde7cc38ae306706af60e9b567a9cac51236be9a85e",
+        "target_digest": "a11b35cc199957ea177f052ba51f2190593468b1718d48e8bf78a542aadebd01"
+      },
       "source": {
         "authors": [
           "Enrico Formenti",
@@ -35,7 +59,7 @@
         "revision": "3f6e0faac8f55646d1574471f5103be4c2150e92",
         "sha256": "23a037dc728dfffdaf4e1dde7cc38ae306706af60e9b567a9cac51236be9a85e"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "a11b35cc199957ea177f052ba51f2190593468b1718d48e8bf78a542aadebd01"
     }
   }
